@@ -2,19 +2,19 @@
 
 叫上伙伴，一起开桌。
 
-当前版本 **2.0.0（构建135）**。
+当前版本 **2.0.0（构建136）**。
 
 - 璀璨宝石：新增三个扩展入口——繁华之城、贸易之路、荣誉之战，各自独立开桌、独立记录，规则按 Cities of Splendor 2017 单模块。
 - 圣托里尼：可移动格子的深蓝实心环，在浅色石板上更清楚。
 - 包含构建134的全部内容：圣托里尼 3D 牌桌与旋转、玩具大作战地图全屏、默认背景音乐。
 
-[打开下载页](https://github.com/caozhangjie/zhuodazi-downloads/releases/tag/v2.0.0-build135) · [直接下载加密包](https://github.com/caozhangjie/zhuodazi-downloads/releases/download/v2.0.0-build135/zhuodazi-android-2.0.0-build135-encrypted.zip)
+[打开下载页](https://github.com/caozhangjie/zhuodazi-downloads/releases/tag/v2.0.0-build136) · [直接下载加密包](https://github.com/caozhangjie/zhuodazi-downloads/releases/download/v2.0.0-build136/zhuodazi-android-2.0.0-build136-encrypted.zip)
 
 ![下载二维码](download-qr.png)
 
 ## 下载与安装
 
-1. 下载 `zhuodazi-android-2.0.0-build135-encrypted.zip`。
+1. 下载 `zhuodazi-android-2.0.0-build136-encrypted.zip`。
 2. 使用支持 AES 加密 ZIP 的工具，输入分享者提供的原密码，解压 APK。
 3. 点开 APK 安装。支持 Android 8 及以上64位设备，原公开版可直接覆盖升级。
 4. 面对面联机时，两端连接同一 Wi-Fi；iPhone 选择“苹果＋安卓通用”，保持 App 在前台。
