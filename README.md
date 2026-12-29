@@ -2,17 +2,18 @@
 
 叫上伙伴，一起开桌。
 
-当前版本 **2.0.0（构建144）**。
+当前版本 **2.0.0（构建145）**。
 
-- 修复构建 143 中璀璨宝石等游戏点击「开始人机对局」后报错、无法开局的问题。
+- 璀璨宝石基础版和三个扩展可先拿宝石，再自选退回至 10 枚。
+- 繁华之城强化了城邦 AI，明确显示领取条件和加分。对决版规则不变。
 
-[打开下载页](https://github.com/caozhangjie/zhuodazi-downloads/releases/tag/v2.0.0-build144) · [直接下载加密包](https://github.com/caozhangjie/zhuodazi-downloads/releases/download/v2.0.0-build144/zhuodazi-android-2.0.0-build144-encrypted.zip)
+[打开下载页](https://github.com/caozhangjie/zhuodazi-downloads/releases/tag/v2.0.0-build145) · [直接下载加密包](https://github.com/caozhangjie/zhuodazi-downloads/releases/download/v2.0.0-build145/zhuodazi-android-2.0.0-build145-encrypted.zip)
 
 ![下载二维码](download-qr.png)
 
 ## 下载与安装
 
-1. 下载 `zhuodazi-android-2.0.0-build144-encrypted.zip`。
+1. 下载 `zhuodazi-android-2.0.0-build145-encrypted.zip`。
 2. 使用支持 AES 加密 ZIP 的工具，输入分享者提供的原密码，解压 APK。
 3. 点开 APK 安装。支持 Android 8 及以上64位设备，原公开版可直接覆盖升级。
 4. 面对面联机时，两端连接同一 Wi-Fi；iPhone 选择“苹果＋安卓通用”，保持 App 在前台。
